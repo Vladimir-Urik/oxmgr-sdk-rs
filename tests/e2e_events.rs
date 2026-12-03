@@ -82,7 +82,7 @@ async fn crash_carries_exit_code_and_stderr_tail() {
     settle().await;
     client
         .start(
-            StartOptions::new("sh -c 'echo first >&2; echo boom-trace >&2; exit 3'")
+            StartOptions::new("sh -c 'echo first >&2; echo boom-trace >&2; sleep 0.3; exit 3'")
                 .name(&name)
                 .restart_policy(RestartPolicy::Never),
         )

@@ -669,7 +669,7 @@ for how to report a vulnerability.
 
 | | |
 | --- | --- |
-| **Project** | oxmgr, developed under the open-source patronage of [Empellio](https://empellio.com) |
+| **Project** | oxmgr, developed under the open-source patronage of [Empellio](https://github.com/empellio) |
 | **Maintainer** | [@Vladimir-Urik](https://github.com/Vladimir-Urik) |
 | **Repository** | [`Vladimir-Urik/oxmgr-sdk-rs`](https://github.com/Vladimir-Urik/oxmgr-sdk-rs) |
 | **Issues** | GitHub issues in this repository; questions about the daemon in `Vladimir-Urik/OxMgr` |
