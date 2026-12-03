@@ -1,0 +1,16 @@
+{
+  "key_hex": "0707070707070707070707070707070707070707070707070707070707070707",
+  "client_nonce": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "server_nonce": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "server_hello_proof": "5510637d627c5d719c8187b8ef24df92d343322e143ea01d9e29fac8eeffaa37",
+  "request_body": "{\"type\":\"ping\"}",
+  "request_proof": "36744a1ebe395750e2ef13534a1e10ce3d963a1826cfc39db1a247363407b9e4",
+  "response_body": "{\"ok\":true,\"message\":\"pong\"}",
+  "response_proof": "dcac74f457427e2884736107c384c2c95eecf90e479f2e02c63b6b99cc6003f6",
+  "ports": {
+    "uid-0": 47824,
+    "uid-501": 57428,
+    "uid-1000": 52081,
+    "win-Administrator": 59233
+  }
+}
