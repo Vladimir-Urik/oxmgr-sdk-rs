@@ -2,7 +2,7 @@
 name = "oxmgr-sdk"
 version = "0.1.0"
 edition = "2021"
-rust-version = "1.82"
+rust-version = "1.88"
 authors = ["Vladimir-Urik"]
 license = "MIT"
 description = "Typed, async Rust client for the oxmgr process manager: authenticated IPC control plane, live event stream and HTTP API."
